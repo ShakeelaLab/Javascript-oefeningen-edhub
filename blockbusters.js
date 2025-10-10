@@ -48,12 +48,15 @@ const movies = [
 //     actors: [ "Tim Robbins", "Morgan Freeman", "Bob Gunton" ]
 // }
 
+console.log(movies[0]);
 
 
 // Opdracht 1b: Log de titel van het eerste object in de 'movies' array
 
 // Verwacht antwoord:
 // The Shawshank Redemption
+
+console.log(movies[0].title);
 
 
 // ------------------------------------------------------------------------------ //
@@ -62,14 +65,15 @@ const movies = [
 // Verwacht antwoord:
 // 6
 
-
+console.log(movies.length);
 
 // Opdracht 2b: Log het indexnummer van de laatste film in de 'movies' array. Let op: wanneer de array langer of korter wordt, moet dit nog steeds werken!
 
 // Verwacht antwoord:
 // 5
 
-
+const lastIndexOfMovies = movies.length - 1;
+console.log(lastIndexOfMovies);
 
 // Opdracht 2c: Log het laatste object in de 'movies' array. Let op: wanneer de array langer of korter wordt, moet dit nog steeds werken!
 // Tip: maak gebruik van de code die je in de vorige opdracht hebt gemaakt.
@@ -82,6 +86,7 @@ const movies = [
 //     actors: [ 'Henry Fonda', 'Lee J. Cobb', 'Martin Balsam' ]
 // }
 
+console.log(movies[lastIndexOfMovies]);
 
 
 // ------------------------------------------------------------------------------ //
@@ -90,14 +95,14 @@ const movies = [
 // Verwachte antwoord:
 // ["John Travolta", "Samuel L. Jackson", "Uma Thurman"]
 
-
+console.log(movies[3].actors);
 
 // Opdracht 3b: Log de tweede acteur van de film "The Shawshank Redemption". Tip: je spreekt dus eerst de array, daarna het object en vervolgens weer een array aan.
 
 // Verwacht antwoord:
 // Morgan Freeman
 
-
+console.log(movies[0].actors[1]);
 
 // Opdracht 3c: Log de laatste acteur van de laatste film in 'movies' array. Let op: wanneer de array langer of korter wordt, of wanneer er meer of minder acteurs in dit rijtje staan, moet dit nog steeds werken!
 // Tip: gebruik hiervoor o.a. jouw code uit 2b voor.
@@ -105,7 +110,7 @@ const movies = [
 // Verwacht antwoord:
 // Martin Balsam
 
-
+console.log(movies[lastIndexOfMovies].actors[2]);
 
 // ------------------------------------------------------------------------------ //
 // Opdracht 4a: Maak een if-else-statement die het woord 'Uitstekende film!!' logt,
@@ -113,7 +118,12 @@ const movies = [
 // Zorg dat je de onderstaande variabele gebruikt en pas eventueel het entry-nummer aan,
 // om te kijken of je algoritme ook werkt wanneer je een andere film selecteert!
 
-const selectedMovie = movies[0];
+// const selectedMovie = movies[0];
+// if (selectedMovie.rating > 8) {
+//   console.log('Uitstekende film!!');
+// } else {
+//   console.log('Goede film!');
+// }
 
 // Verwacht antwoord bij 'const selectedMovie = movies[0]':
 // Uitstekende film!!
@@ -138,3 +148,11 @@ const selectedMovie = movies[0];
 // Verwacht antwoord bij 'const selectedMovie = movies[5]':
 // Matige film
 
+const selectedMovie = movies[3];
+if ((selectedMovie.rating < 8) && (selectedMovie.rating > 6.5)) {
+  console.log('Kijktip!');
+} else if (selectedMovie.rating > 8) {
+  console.log("Topper!");
+} else {
+  console.log('Matige film');
+}
