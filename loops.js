@@ -19,11 +19,15 @@
 // De waarde van i is: 3
 // De waarde van i is: 4
 // ==========================================
+console.log("=".repeat(40));
+console.log("Opdracht 2");
 
+for (let i = 0; i < 5; i++){
+    console.log(`De waarde van i is: ${i}`);
+}
 
-
-
-
+console.log("=".repeat(40));
+console.log("Opdracht 3a");
 // ==========================================
 // Opdracht 3a. Maak een for-loop die de waarde van i logt. De loop begint bij 2 (!) en loopt tot en met 10.
 // Verwachte uitkomst:
@@ -38,10 +42,12 @@
 // 10
 // ==========================================
 
+for (let i = 2; i <= 10; i++) {
+    console.log(i);
+}
 
-
-
-
+console.log("=".repeat(40));
+console.log("Opdracht 3b");
 // ==========================================
 // Opdracht 3b. Gebruik dezelfde for-loop uit 3a, maar log nu de waarde van i vermenigvuldigd met 7.
 // Verwachte uitkomst:
@@ -56,10 +62,13 @@
 // 70
 // ==========================================
 
+for (let i = 2; i <= 10; i++) {
+    console.log(i*7);
+}
 
 
-
-
+console.log("=".repeat(40));
+console.log("Opdracht 3c");
 // ==========================================
 // Opdracht 3c. Gebruik dezelfde for-loop uit 3b, maar zorg dat de volgende zin wordt gelogd: "Wanneer een hond [x] jaar is, staat dat gelijk aan [y] mensenjaren." Tip: 1 hondenjaar staat gelijk aan 7 mensenjaren.
 // Verwachte uitkomst:
@@ -74,10 +83,12 @@
 // Wanneer een hond 10 jaar is, staat dat gelijk aan 70 mensenjaren.
 // ==========================================
 
+for (let i = 2; i <= 10; i++) {
+    console.log(`Wanneer een hond ${i} jaar is, staat gelijk aan ${i*7} mensenjaren`);
+}
 
-
-
-
+console.log("=".repeat(40));
+console.log("Bonusopdracht");
 // ==========================================
 // Bonusopdracht. Maak een for-loop die van 0 tot 15 loopt. Voor ieder getal wordt in de console gelogd of het getal EVEN of ONEVEN is.
 // Verwachte uitkomsten:
@@ -92,6 +103,13 @@
 // Tip 2: Een getal is EVEN als je het deelt door 2 en er blijft niets over... Doet dit nog geen belletje rinkelen? Google dan eens naar 'MDN webdocs remainder operator'.
 // ==========================================
 
-
+for (let i = 0; i <= 15 ; i++) {
+    if (i % 2 === 0) {
+        console.log(`${i} is even`);
+    }
+  else if (i % 2 === 1){
+        console.log(`${i} is oneven`);
+    }
+}
 
 
